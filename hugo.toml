@@ -15,7 +15,7 @@ defaultContentLanguage = "en"
   weight = 1
 
 [[menu.main]]
-  name = "Field Notes"
+  name = "Notes"
   url = "/notes/"
   identifier = "notes"
   weight = 2
