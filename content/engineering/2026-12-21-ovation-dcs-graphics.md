@@ -123,11 +123,11 @@ The timer popup was integrated into the existing Service Water Pump graphic.
 
 This required connecting the graphic objects to the appropriate control points and configuring operator interactions.
 
-![Ovation Control Builder logic diagram](/static/images/Control-logic-swp.webp)
+![Ovation Control Builder logic diagram showing the pump timer control sequence](/static/images/Control-logic-swp.webp)
 
 *Figure 1. Control logic developed for the pump timer function.*
 
-![Ovation Control Builder logic diagram](/static/images/Faceplate-swp.webp)
+![Ovation Graphics Builder timer popup showing target, elapsed time and remaining time](/static/images/Faceplate-swp.webp)
 
 *Figure 2. Timer operator interface.*
 
